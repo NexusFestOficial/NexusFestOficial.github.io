@@ -1,56 +1,38 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
+  <meta name="description" content="NEXUS: punto de encuentro de la cultura asiática, geek, anime, cosplay y comunidad en Frontera, Centla, Tabasco.">
+  <meta name="theme-color" content="#050509">
+  <meta name="robots" content="index, follow">
 
-  <meta
-    name="description"
-    content="NEXUS FEST — Primera edición. Anime, cosplay, videojuegos, arte, concursos, expositores y entretenimiento en Frontera, Centla, Tabasco."
-  >
+  <title>NEXUS | Comunidad, cultura y experiencias</title>
 
-  <meta
-    name="theme-color"
-    content="#050509"
-  >
-
-  <title>NEXUS FEST | Primera Edición</title>
-
-  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Orbitron:wght@500;600;700;800&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- CSS -->
   <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
 
-  <!-- ========================= -->
-  <!-- HEADER -->
-  <!-- ========================= -->
+  <!-- =====================================
+       ENCABEZADO Y NAVEGACIÓN
+  ====================================== -->
 
   <header class="header" id="inicio">
 
     <div class="container nav">
 
-      <a href="#inicio" class="logo">
-        <img
-          src="assets/img/logo-nexus-fest-sin-fondo.png"
-          alt="NEXUS FEST"
-        >
+      <a href="#inicio" class="logo" aria-label="NEXUS, inicio">
+        <img src="assets/img/logo-nexus.png" alt="NEXUS">
       </a>
 
-      <!-- BOTÓN MENÚ MÓVIL -->
       <button
         class="menu-toggle"
         id="menuToggle"
@@ -63,35 +45,14 @@
         <span></span>
       </button>
 
-      <!-- NAVEGACIÓN -->
-      <nav class="nav-menu" id="navMenu">
+      <nav class="nav-menu" id="navMenu" aria-label="Navegación principal">
 
         <ul class="nav-links">
-
-          <li>
-            <a href="#inicio">Inicio</a>
-          </li>
-
-          <li>
-            <a href="#evento">Evento</a>
-          </li>
-
-          <li>
-            <a href="#concursos">Concursos</a>
-          </li>
-
-          <li>
-            <a href="#stands">Stands</a>
-          </li>
-
-          <li>
-            <a href="#acceso">Acceso</a>
-          </li>
-
-          <li>
-            <a href="#ubicacion">Ubicación</a>
-          </li>
-
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nexus">¿Qué es Nexus?</a></li>
+          <li><a href="#agenda">Agenda 2027</a></li>
+          <li><a href="#comunidad">Comunidad</a></li>
+          <li><a href="#archivo">Archivo</a></li>
         </ul>
 
       </nav>
@@ -101,55 +62,61 @@
   </header>
 
 
-  <!-- ========================= -->
-  <!-- HERO -->
-  <!-- ========================= -->
-
   <main>
 
-    <section class="hero">
+    <!-- =====================================
+         PORTADA PRINCIPAL
+    ====================================== -->
 
-      <div class="hero-background"></div>
+    <section class="portal-hero" aria-labelledby="portal-title">
 
-      <div class="container hero-content">
+      <div class="portal-hero-grid"></div>
 
-        <div class="hero-logo">
-          <img
-            src="assets/img/logo-nexus-fest-sin-fondo.png"
-            alt="NEXUS FEST Primera Edición"
-          >
-        </div>
+      <div class="container portal-hero-inner">
 
-        <p class="hero-edition">
-          PRIMERA EDICIÓN
+        <p class="portal-eyebrow">
+          <span></span>
+          CULTURA · COMUNIDAD · EXPERIENCIAS
         </p>
 
-        <h1>
-          LA EXPERIENCIA GEEK
-          <span>ESTÁ POR COMENZAR.</span>
+        <img
+          class="portal-hero-logo"
+          src="assets/img/logo-nexus.png"
+          alt="Logotipo de NEXUS"
+        >
+
+        <h1 id="portal-title">
+          EL PUNTO DE ENCUENTRO<br>
+          <span>DE LO QUE TE APASIONA.</span>
         </h1>
 
-        <p class="hero-description">
-          Anime, cosplay, videojuegos, arte, concursos,
-          expositores, coleccionables y mucho más.
+        <p class="portal-hero-copy">
+          Un espacio para conectar la cultura asiática, el universo geek,
+          el anime, el cosplay, el talento local y a todas las personas
+          que comparten estas pasiones.
         </p>
 
-        <div class="hero-buttons">
+        <div class="portal-hero-actions">
 
-          <a href="#evento" class="btn btn-primary">
-            DESCUBRE NEXUS FEST
+          <a class="btn btn-primary" href="#agenda">
+            EXPLORAR AGENDA 2027
           </a>
 
-          <a href="#concursos" class="btn btn-outline">
-            VER CONCURSOS
+          <a class="btn btn-outline" href="#nexus">
+            CONOCE NEXUS
           </a>
 
         </div>
 
-        <div class="hero-date">
+        <div class="portal-hero-note">
 
-          <span>04 OCTUBRE 2026</span>
-          <strong>FRONTERA, CENTLA, TABASCO</strong>
+          <span class="portal-star">✦</span>
+
+          <span>FRONTERA, CENTLA, TABASCO</span>
+
+          <span class="portal-note-line"></span>
+
+          <span>UNA COMUNIDAD EN MOVIMIENTO</span>
 
         </div>
 
@@ -158,628 +125,887 @@
     </section>
 
 
-    <!-- ========================= -->
-    <!-- CUENTA REGRESIVA -->
-    <!-- ========================= -->
+    <!-- =====================================
+         ¿QUÉ ES NEXUS?
+    ====================================== -->
 
-    <section class="countdown-section">
+    <section class="portal-intro section" id="nexus">
+
+      <div class="container portal-intro-grid">
+
+        <div>
+
+          <p class="portal-kicker">MÁS QUE UN NOMBRE</p>
+
+          <h2>NEXUS ES EL PUNTO DE ENCUENTRO.</h2>
+
+        </div>
+
+        <div class="portal-intro-copy">
+
+          <p>
+            Nexus reúne personas, ideas y expresiones alrededor de aquello
+            que nos apasiona. Creamos experiencias donde la cultura asiática,
+            el anime, el cosplay y el mundo geek se encuentran con el talento
+            y la identidad de nuestra comunidad.
+          </p>
+
+          <p>
+            Desde grandes convenciones hasta actividades y encuentros
+            temáticos, buscamos construir un espacio para descubrir,
+            participar y conectar.
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <div class="container portal-pillars">
+
+        <article>
+
+          <span>01</span>
+
+          <h3>CULTURA</h3>
+
+          <p>
+            Tradiciones, expresiones y referentes de la cultura asiática.
+          </p>
+
+        </article>
+
+
+        <article>
+
+          <span>02</span>
+
+          <h3>UNIVERSO GEEK</h3>
+
+          <p>
+            Anime, videojuegos, cosplay, ilustración y entretenimiento.
+          </p>
+
+        </article>
+
+
+        <article>
+
+          <span>03</span>
+
+          <h3>COMUNIDAD</h3>
+
+          <p>
+            Personas, talento local y nuevas conexiones.
+          </p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- =====================================
+         AGENDA NEXUS 2027
+    ====================================== -->
+
+    <section
+      class="portal-agenda section"
+      id="agenda"
+      aria-labelledby="agenda-title"
+    >
 
       <div class="container">
 
-        <p class="section-kicker">
-          EL MOMENTO SE ACERCA
+        <div class="portal-section-heading">
+
+          <p class="portal-kicker">LO QUE VIENE</p>
+
+          <h2 id="agenda-title">
+            AGENDA <span>2027</span>
+          </h2>
+
+          <p>
+            Un año de encuentros, actividades y experiencias.
+            Algunas fechas y detalles se anunciarán próximamente.
+          </p>
+
+        </div>
+
+
+        <!-- LÍNEA DEL TIEMPO -->
+
+        <div class="portal-timeline-image">
+
+          <div class="portal-image-label">
+            AGENDA VISUAL NEXUS 2027
+          </div>
+
+          <img
+            src="assets/img/eventos/linea-tiempo-nexus-2027.png"
+            alt="Línea del tiempo de los eventos Nexus 2027"
+            loading="lazy"
+            decoding="async"
+            onerror="this.closest('.portal-timeline-image').classList.add('is-placeholder'); this.style.display='none';"
+          >
+
+          <div class="portal-timeline-placeholder">
+
+            <span>✦</span>
+
+            <strong>LA LÍNEA DEL TIEMPO NEXUS 2027</strong>
+
+            <p>
+              No se pudo cargar la imagen de la agenda.
+              Verifica que el archivo esté en la ruta indicada.
+            </p>
+
+            <small>
+              assets/img/eventos/linea-tiempo-nexus-2027.png
+            </small>
+
+          </div>
+
+        </div>
+
+
+        <!-- TARJETAS DE EVENTOS -->
+
+        <div class="portal-event-grid">
+
+
+          <!-- NEXUS KOKORO -->
+
+          <article class="portal-event-card">
+
+            <div class="portal-event-top">
+
+              <span>14 FEBRERO</span>
+
+              <span class="portal-status">
+                FECHA PREVISTA
+              </span>
+
+            </div>
+
+            <p class="portal-event-code">NEXUS · 01</p>
+
+            <div
+              class="portal-event-logo-wrap"
+              style="min-height:112px; display:flex; align-items:center; justify-content:center; margin:1rem 0 1.2rem; padding:.5rem; border-radius:8px; background:rgba(255,255,255,.035);"
+            >
+
+              <img
+                class="portal-event-logo"
+                src="assets/img/eventos/logos/nexus-kokoro.png"
+                alt="Logotipo de NEXUS KOKORO"
+                loading="lazy"
+                decoding="async"
+                style="display:block; width:100%; max-width:240px; max-height:104px; object-fit:contain;"
+                onerror="this.closest('.portal-event-logo-wrap').style.display='none';"
+              >
+
+            </div>
+
+            <h3>KOKORO</h3>
+
+            <p>
+              Un encuentro para celebrar los vínculos, la amistad
+              y las conexiones que nacen en comunidad.
+            </p>
+
+            <div class="portal-event-bottom">
+
+              <span>2027</span>
+
+              <span>DETALLES PRÓXIMAMENTE</span>
+
+            </div>
+
+          </article>
+
+
+          <!-- NEXUS MACUILÍS -->
+
+          <article class="portal-event-card">
+
+            <div class="portal-event-top">
+
+              <span>16 MAYO</span>
+
+              <span class="portal-status">
+                FECHA PREVISTA
+              </span>
+
+            </div>
+
+            <p class="portal-event-code">NEXUS · 02</p>
+
+            <div
+              class="portal-event-logo-wrap"
+              style="min-height:112px; display:flex; align-items:center; justify-content:center; margin:1rem 0 1.2rem; padding:.5rem; border-radius:8px; background:rgba(255,255,255,.035);"
+            >
+
+              <img
+                class="portal-event-logo"
+                src="assets/img/eventos/logos/nexus-macuilis.png"
+                alt="Logotipo de NEXUS MACUILÍS"
+                loading="lazy"
+                decoding="async"
+                style="display:block; width:100%; max-width:240px; max-height:104px; object-fit:contain;"
+                onerror="this.closest('.portal-event-logo-wrap').style.display='none';"
+              >
+
+            </div>
+
+            <h3>MACUILÍS</h3>
+
+            <p>
+              Una celebración con identidad tabasqueña, tradición
+              y un toque de cultura japonesa.
+            </p>
+
+            <div class="portal-event-bottom">
+
+              <span>2027</span>
+
+              <span>DETALLES PRÓXIMAMENTE</span>
+
+            </div>
+
+          </article>
+
+
+          <!-- NEXUS KIZUNA -->
+
+          <article class="portal-event-card portal-event-tba">
+
+            <div class="portal-event-top">
+
+              <span>FECHA POR ANUNCIAR</span>
+
+              <span class="portal-status portal-status-muted">
+                PRÓXIMAMENTE
+              </span>
+
+            </div>
+
+            <p class="portal-event-code">NEXUS · 03</p>
+
+            <div
+              class="portal-event-logo-wrap"
+              style="min-height:112px; display:flex; align-items:center; justify-content:center; margin:1rem 0 1.2rem; padding:.5rem; border-radius:8px; background:rgba(255,255,255,.035);"
+            >
+
+              <img
+                class="portal-event-logo"
+                src="assets/img/eventos/logos/nexus-kizuna.png"
+                alt="Logotipo de NEXUS KIZUNA"
+                loading="lazy"
+                decoding="async"
+                style="display:block; width:100%; max-width:240px; max-height:104px; object-fit:contain;"
+                onerror="this.closest('.portal-event-logo-wrap').style.display='none';"
+              >
+
+            </div>
+
+            <h3>KIZUNA</h3>
+
+            <p>
+              Un nuevo encuentro para seguir fortaleciendo
+              los lazos de nuestra comunidad.
+            </p>
+
+            <div class="portal-event-bottom">
+
+              <span>2027</span>
+
+              <span>EN PREPARACIÓN</span>
+
+            </div>
+
+          </article>
+
+
+          <!-- NEXUS FEST 2027 -->
+
+          <article class="portal-event-card portal-event-featured">
+
+            <div class="portal-event-top">
+
+              <span>SEGUNDA EDICIÓN</span>
+
+              <span class="portal-status portal-status-muted">
+                FECHA POR ANUNCIAR
+              </span>
+
+            </div>
+
+            <p class="portal-event-code">EVENTO PRINCIPAL</p>
+
+            <div
+              class="portal-event-logo-wrap"
+              style="min-height:112px; display:flex; align-items:center; justify-content:center; margin:1rem 0 1.2rem; padding:.5rem; border-radius:8px; background:rgba(255,255,255,.035);"
+            >
+
+              <img
+                class="portal-event-logo"
+                src="assets/img/eventos/logos/nexus-fest-2027.png"
+                alt="Logotipo de NEXUS FEST 2027"
+                loading="lazy"
+                decoding="async"
+                style="display:block; width:100%; max-width:240px; max-height:104px; object-fit:contain;"
+                onerror="this.closest('.portal-event-logo-wrap').style.display='none';"
+              >
+
+            </div>
+
+            <h3>NEXUS FEST</h3>
+
+            <p>
+              La gran experiencia de Nexus regresa.
+              Muy pronto compartiremos novedades.
+            </p>
+
+            <div class="portal-event-bottom">
+
+              <span>2027</span>
+
+              <span>EN PREPARACIÓN</span>
+
+            </div>
+
+          </article>
+
+
+          <!-- NEXUS FUYU -->
+
+          <article class="portal-event-card portal-event-tba">
+
+            <div class="portal-event-top">
+
+              <span>FECHA POR ANUNCIAR</span>
+
+              <span class="portal-status portal-status-muted">
+                PRÓXIMAMENTE
+              </span>
+
+            </div>
+
+            <p class="portal-event-code">NEXUS · 05</p>
+
+            <div
+              class="portal-event-logo-wrap"
+              style="min-height:112px; display:flex; align-items:center; justify-content:center; margin:1rem 0 1.2rem; padding:.5rem; border-radius:8px; background:rgba(255,255,255,.035);"
+            >
+
+              <img
+                class="portal-event-logo"
+                src="assets/img/eventos/logos/nexus-fuyu.png"
+                alt="Logotipo de NEXUS FUYU"
+                loading="lazy"
+                decoding="async"
+                style="display:block; width:100%; max-width:240px; max-height:104px; object-fit:contain;"
+                onerror="this.closest('.portal-event-logo-wrap').style.display='none';"
+              >
+
+            </div>
+
+            <h3>FUYU</h3>
+
+            <p>
+              Una experiencia para cerrar el año compartiendo
+              el espíritu de la temporada.
+            </p>
+
+            <div class="portal-event-bottom">
+
+              <span>2027</span>
+
+              <span>EN PREPARACIÓN</span>
+
+            </div>
+
+          </article>
+
+
+        </div>
+
+        <p class="portal-agenda-disclaimer">
+          La agenda puede presentar ajustes. Las fechas marcadas como
+          previstas no constituyen una convocatoria oficial.
         </p>
 
-        <h2>
-          FALTAN
-        </h2>
-
-        <div class="countdown" id="countdown">
-
-          <div class="count-box">
-            <strong id="days">00</strong>
-            <span>DÍAS</span>
-          </div>
-
-          <div class="count-box">
-            <strong id="hours">00</strong>
-            <span>HORAS</span>
-          </div>
-
-          <div class="count-box">
-            <strong id="minutes">00</strong>
-            <span>MINUTOS</span>
-          </div>
-
-          <div class="count-box">
-            <strong id="seconds">00</strong>
-            <span>SEGUNDOS</span>
-          </div>
-
-        </div>
-
       </div>
 
     </section>
 
 
-    <!-- ========================= -->
-    <!-- EVENTO -->
-    <!-- ========================= -->
+    <!-- =====================================
+         COMUNIDAD
+    ====================================== -->
 
-    <section class="section event-section" id="evento">
+    
+<section class="portal-community section" id="comunidad">
 
-      <div class="container">
+  <div class="container portal-community-grid">
 
-        <div class="section-heading">
+    <!-- MENSAJE DE LA COMUNIDAD -->
 
-          <p class="section-kicker">
-            BIENVENIDO A
-          </p>
+    <div>
 
-          <h2>
-            NEXUS <span>FEST</span>
-          </h2>
+      <p class="portal-kicker">
+        ESTE ESPACIO TAMBIÉN ES TUYO
+      </p>
 
-          <p>
-            Una nueva experiencia llega a Frontera.
+      <h2>
+        LA COMUNIDAD<br>
+        <span>HACE A NEXUS.</span>
+      </h2>
+
+      <p>
+        Queremos que Nexus sea un lugar para conocer personas
+        con intereses en común, compartir proyectos, descubrir
+        talento y participar en actividades más allá de una convención.
+      </p>
+
+      <a
+        class="btn btn-primary"
+        href="https://www.facebook.com/share/1Kh1a2YHDY/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        SÍGUENOS EN FACEBOOK
+      </a>
+
+    </div>
+
+
+    <!-- COMPOSICIÓN VISUAL NEXUS -->
+
+    <div
+      class="portal-community-art"
+      role="img"
+      aria-label="NEXUS reúne cultura asiática, anime, cosplay, videojuegos y comunidad."
+    >
+
+      <div style="
+        position:relative;
+        width:100%;
+        min-height:340px;
+        height:100%;
+        box-sizing:border-box;
+        overflow:hidden;
+        padding:clamp(20px, 4vw, 38px);
+        display:flex;
+        flex-direction:column;
+        justify-content:space-between;
+        background:
+          linear-gradient(135deg, rgba(255,126,0,.10), transparent 48%),
+          #09090d;
+        border:1px solid rgba(255,145,30,.32);
+        border-radius:12px;
+      ">
+
+        <!-- ENCABEZADO DEL PANEL -->
+
+        <div style="
+          display:flex;
+          justify-content:space-between;
+          align-items:center;
+          gap:12px;
+          padding-bottom:14px;
+          border-bottom:1px solid rgba(255,255,255,.15);
+        ">
+
+          <span style="
+            color:#f89a36;
+            font-family:Montserrat, sans-serif;
+            font-size:10px;
+            font-weight:800;
+            letter-spacing:2.5px;
+          ">
+            EL UNIVERSO NEXUS
+          </span>
+
+          <span style="
+            color:rgba(255,255,255,.55);
+            font-family:Montserrat, sans-serif;
+            font-size:10px;
+            letter-spacing:1px;
+          ">
+            FRONTERA · TABASCO
+          </span>
+
+        </div>
+
+
+        <!-- IDENTIDAD CENTRAL -->
+
+        <div style="
+          position:relative;
+          padding:25px 0 23px;
+          text-align:center;
+        ">
+
+          <div style="
+            position:absolute;
+            top:50%;
+            left:50%;
+            width:min(85%, 310px);
+            height:1px;
+            transform:translate(-50%,-50%);
+            background:linear-gradient(
+              90deg,
+              transparent,
+              rgba(255,139,24,.35),
+              transparent
+            );
+          "></div>
+
+          <div style="
+            position:relative;
+            color:#ffffff;
+            font-family:Orbitron, Montserrat, sans-serif;
+            font-size:clamp(38px, 6vw, 64px);
+            font-weight:800;
+            letter-spacing:5px;
+            line-height:1.15;
+            text-shadow:0 3px 24px rgba(255,125,0,.24);
+          ">
+            NEXUS
+          </div>
+
+          <div style="
+            width:55px;
+            height:3px;
+            margin:16px auto 13px;
+            background:linear-gradient(90deg,#ff7900,#ffc15c);
+          "></div>
+
+          <p style="
+            position:relative;
+            margin:0;
+            color:#ffad4b;
+            font-family:Montserrat, sans-serif;
+            font-size:11px;
+            font-weight:800;
+            letter-spacing:3px;
+          ">
+            PASIONES QUE NOS UNEN
           </p>
 
         </div>
 
 
-        <div class="event-grid">
+        <!-- ÁREAS DE LA COMUNIDAD -->
 
-          <div class="event-text">
+        <div style="
+          display:grid;
+          grid-template-columns:repeat(2,minmax(0,1fr));
+          gap:10px;
+        ">
 
-            <h3>
-              Donde la cultura geek cobra vida.
-            </h3>
+          <!-- CULTURA ASIÁTICA -->
 
-            <p>
-              NEXUS FEST nace como un espacio para reunir
-              a quienes comparten la pasión por el anime,
-              cosplay, videojuegos, ilustración, coleccionables
-              y entretenimiento.
-            </p>
+          <div style="
+            min-height:75px;
+            box-sizing:border-box;
+            padding:13px;
+            display:flex;
+            align-items:center;
+            gap:12px;
+            background:rgba(255,255,255,.045);
+            border:1px solid rgba(255,255,255,.11);
+            border-left:3px solid #ff8b19;
+            border-radius:5px;
+          ">
 
-            <p>
-              Nuestra primera edición está diseñada para
-              disfrutar en familia, conocer nuevas personas,
-              descubrir talento y vivir momentos que quieras
-              recordar.
-            </p>
+            <span style="
+              color:#ff9b35;
+              font-family:serif;
+              font-size:27px;
+              font-weight:700;
+            ">和</span>
 
-            <a href="#concursos" class="text-link">
-              DESCUBRE LOS CONCURSOS →
-            </a>
+            <span style="
+              color:#ffffff;
+              font-family:Montserrat, sans-serif;
+              font-size:11px;
+              font-weight:800;
+              letter-spacing:1px;
+            ">
+              CULTURA<br>ASIÁTICA
+            </span>
 
           </div>
 
 
-          <div class="event-info">
+          <!-- ANIME -->
 
-            <div class="info-card">
+          <div style="
+            min-height:75px;
+            box-sizing:border-box;
+            padding:13px;
+            display:flex;
+            align-items:center;
+            gap:12px;
+            background:rgba(255,255,255,.045);
+            border:1px solid rgba(255,255,255,.11);
+            border-left:3px solid #ff8b19;
+            border-radius:5px;
+          ">
 
-              <span>📅</span>
+            <span style="
+              color:#ff9b35;
+              font-family:Orbitron, sans-serif;
+              font-size:23px;
+              font-weight:800;
+            ">A</span>
 
-              <div>
-                <small>FECHA</small>
-                <strong>04 DE OCTUBRE DE 2026</strong>
-              </div>
-
-            </div>
-
-
-            <div class="info-card">
-
-              <span>📍</span>
-
-              <div>
-                <small>LUGAR</small>
-                <strong>
-                  CENTRO RECREATIVO
-                </strong>
-                <em>
-                  Frontera, Centla, Tabasco
-                </em>
-              </div>
-
-            </div>
-
-
-            <div class="info-card">
-
-              <span>🎟️</span>
-
-              <div>
-                <small>ENTRADA</small>
-                <strong>COMPLETAMENTE GRATUITA</strong>
-              </div>
-
-            </div>
+            <span style="
+              color:#ffffff;
+              font-family:Montserrat, sans-serif;
+              font-size:11px;
+              font-weight:800;
+              letter-spacing:1px;
+            ">
+              ANIME<br>Y MANGA
+            </span>
 
           </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- ========================= -->
-    <!-- EXPERIENCIA -->
-    <!-- ========================= -->
-
-    <section class="section dark-section">
-
-      <div class="container">
-
-        <div class="section-heading light">
-
-          <p class="section-kicker">
-            VIVE LA EXPERIENCIA
-          </p>
-
-          <h2>
-            MUCHO MÁS QUE UN EVENTO.
-          </h2>
-
-          <p>
-            Un espacio creado para disfrutar,
-            descubrir y compartir.
-          </p>
-
-        </div>
-
-
-        <div class="experience-grid">
-
-          <article class="experience-card">
-
-            <div class="experience-icon">🎭</div>
-
-            <h3>Cosplay</h3>
-
-            <p>
-              Demuestra tu creatividad, personaje
-              y pasión sobre el escenario.
-            </p>
-
-          </article>
-
-
-          <article class="experience-card">
-
-            <div class="experience-icon">🎮</div>
-
-            <h3>Videojuegos</h3>
-
-            <p>
-              Diversión, dinámicas y actividades
-              para los amantes del gaming.
-            </p>
-
-          </article>
-
-
-          <article class="experience-card">
-
-            <div class="experience-icon">🎨</div>
-
-            <h3>Arte</h3>
-
-            <p>
-              Conoce artistas e ilustradores
-              y descubre nuevas propuestas.
-            </p>
-
-          </article>
-
-
-          <article class="experience-card">
-
-            <div class="experience-icon">🛍️</div>
-
-            <h3>Zona Comercial</h3>
-
-            <p>
-              Encuentra productos, coleccionables,
-              accesorios, arte y mucho más.
-            </p>
-
-          </article>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- ========================= -->
-    <!-- CONCURSOS -->
-    <!-- ========================= -->
-
-    <section class="section contests-section" id="concursos">
-
-      <div class="container">
-
-        <div class="section-heading">
-
-          <p class="section-kicker">
-            DEMUESTRA TU TALENTO
-          </p>
-
-          <h2>
-            CONCURSOS
-          </h2>
-
-          <p>
-            El escenario de NEXUS FEST te está esperando.
-          </p>
-
-        </div>
-
-
-        <div class="contest-grid">
 
 
           <!-- COSPLAY -->
 
-          <article class="contest-card featured">
-
-            <div class="contest-number">
-              01
-            </div>
-
-            <div class="contest-content">
-
-              <span class="contest-tag">
-                COSPLAY
-              </span>
-
-              <h3>
-                CONCURSO DE COSPLAY
-              </h3>
-
-              <p>
-                Dos categorías para demostrar que
-                tu personaje puede conquistar el escenario.
-              </p>
-
-              <ul>
-
-                <li>
-                  <strong>Infantil:</strong>
-                  hasta 12 años.
-                </li>
-
-                <li>
-                  <strong>General:</strong>
-                  13 años en adelante.
-                </li>
-
-              </ul>
-
-              <a href="cosplay.html" class="contest-link">
-                VER CONVOCATORIA →
-              </a>
-
-            </div>
-
-          </article>
-
-
-          <!-- ART -->
-
-          <article class="contest-card">
-
-            <div class="contest-number">
-              02
-            </div>
-
-            <div class="contest-content">
-
-              <span class="contest-tag">
-                ILUSTRACIÓN
-              </span>
-
-              <h3>
-                NEXUS ART CHALLENGE
-              </h3>
-
-              <p>
-                Convierte tus ideas en arte y deja
-                que tu creatividad hable por ti.
-              </p>
-
-              <a href="nexus-art-challenge.html" class="contest-link">
-                VER CONVOCATORIA →
-              </a>
-
-            </div>
-
-          </article>
-
-
-          <!-- IDOL -->
-
-          <article class="contest-card">
-
-            <div class="contest-number">
-              03
-            </div>
-
-            <div class="contest-content">
-
-              <span class="contest-tag">
-                BAILE
-              </span>
-
-              <h3>
-                IDOL GROUP BATTLE
-              </h3>
-
-              <p>
-                Reúne a tu equipo, prepara la coreografía
-                y demuestra de qué están hechos.
-              </p>
-
-              <ul>
-
-                <li>
-                  Grupos de <strong>3 a 8 integrantes.</strong>
-                </li>
-
-              </ul>
-
-              <a href="idol-group-battle.html" class="contest-link">
-                VER CONVOCATORIA →
-              </a>
-
-            </div>
-
-          </article>
-
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- ========================= -->
-    <!-- STANDS -->
-    <!-- ========================= -->
-
-    <section class="section stands-section" id="stands">
-
-      <div class="container">
-
-        <div class="section-heading light">
-
-          <p class="section-kicker">
-            DESCUBRE · COMPRA · COLECCIONA
-          </p>
-
-          <h2>
-            ZONA COMERCIAL
-          </h2>
-
-          <p>
-            El lugar perfecto para encontrar
-            algo que quieras llevarte a casa.
-          </p>
-
-        </div>
-
-
-        <div class="stands-content">
-
-          <div class="stands-text">
-
-            <h3>
-              ¿Tienes un negocio?
-            </h3>
-
-            <p>
-              Forma parte de la primera edición de
-              NEXUS FEST y conecta con nuevos clientes
-              dentro de nuestra zona comercial.
-            </p>
-
-            <!--
-              IMPORTANTE:
-              Este enlace queda temporalmente en "#"
-              hasta colocar el número oficial de WhatsApp.
-            -->
-
-            <a
-              href="stands.html"
-              class="btn btn-primary"
-            >
-              QUIERO UN STAND
-            </a>
-
-          </div>
-
-
-          <div class="stands-list">
-
-            <div>🧸 Coleccionables</div>
-            <div>🎨 Arte e ilustración</div>
-            <div>👕 Ropa y accesorios</div>
-            <div>🎮 Gaming</div>
-            <div>✨ Productos geek</div>
-            <div>🛍️ Merchandising</div>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- ========================= -->
-    <!-- ACCESO -->
-    <!-- ========================= -->
-
-    <section class="section access-section" id="acceso">
-
-      <div class="container">
-
-        <div class="access-box">
-
-          <p class="section-kicker">
-            PREPARA TU VISITA
-          </p>
-
-          <h2>
-            LA ENTRADA ES
-            <span>GRATUITA.</span>
-          </h2>
-
-          <p>
-            Disfruta de la primera edición de
-            NEXUS FEST sin costo de entrada.
-          </p>
-
-          <div class="access-details">
-
-            <div>
-              <strong>04</strong>
-              <span>OCTUBRE</span>
-            </div>
-
-            <div>
-              <strong>2026</strong>
-              <span>FRONTERA</span>
-            </div>
-
-            <div>
-              <strong>FREE</strong>
-              <span>ENTRADA</span>
-            </div>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- ========================= -->
-    <!-- UBICACIÓN -->
-    <!-- ========================= -->
-
-    <section class="section location-section" id="ubicacion">
-
-      <div class="container">
-
-        <div class="section-heading">
-
-          <p class="section-kicker">
-            NOS VEMOS EN
-          </p>
-
-          <h2>
-            FRONTERA
-          </h2>
-
-          <p>
-            Centro Recreativo, Frontera,
-            Centla, Tabasco.
-          </p>
-
-        </div>
-
-
-        <div class="location-box">
-
-          <div class="location-info">
-
-            <span class="location-icon">
-              📍
+          <div style="
+            min-height:75px;
+            box-sizing:border-box;
+            padding:13px;
+            display:flex;
+            align-items:center;
+            gap:12px;
+            background:rgba(255,255,255,.045);
+            border:1px solid rgba(255,255,255,.11);
+            border-left:3px solid #ff8b19;
+            border-radius:5px;
+          ">
+
+            <span style="
+              color:#ff9b35;
+              font-size:25px;
+            ">✦</span>
+
+            <span style="
+              color:#ffffff;
+              font-family:Montserrat, sans-serif;
+              font-size:11px;
+              font-weight:800;
+              letter-spacing:1px;
+            ">
+              COSPLAY<br>Y CREATIVIDAD
             </span>
 
-            <h3>
-              CENTRO RECREATIVO
-            </h3>
+          </div>
 
-            <p>
-              Frontera, Centla, Tabasco
-            </p>
 
-            <a
-              href="https://www.google.com/maps/search/?api=1&query=Centro+Recreativo+Frontera+Centla+Tabasco"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-primary"
-            >
-              VER EN GOOGLE MAPS
-            </a>
+          <!-- VIDEOJUEGOS -->
+
+          <div style="
+            min-height:75px;
+            box-sizing:border-box;
+            padding:13px;
+            display:flex;
+            align-items:center;
+            gap:12px;
+            background:rgba(255,255,255,.045);
+            border:1px solid rgba(255,255,255,.11);
+            border-left:3px solid #ff8b19;
+            border-radius:5px;
+          ">
+
+            <span style="
+              color:#ff9b35;
+              font-size:24px;
+            ">⌁</span>
+
+            <span style="
+              color:#ffffff;
+              font-family:Montserrat, sans-serif;
+              font-size:11px;
+              font-weight:800;
+              letter-spacing:1px;
+            ">
+              VIDEOJUEGOS<br>Y MUNDO GEEK
+            </span>
 
           </div>
 
         </div>
+
+
+        <!-- FRASE DE CIERRE -->
+
+        <div style="
+          margin-top:19px;
+          padding-top:14px;
+          display:flex;
+          align-items:center;
+          justify-content:center;
+          gap:10px;
+          border-top:1px solid rgba(255,255,255,.15);
+        ">
+
+          <span style="
+            color:#ff941f;
+            font-size:15px;
+          ">✦</span>
+
+          <span style="
+            color:rgba(255,255,255,.78);
+            font-family:Montserrat, sans-serif;
+            font-size:10px;
+            font-weight:700;
+            letter-spacing:2px;
+            text-align:center;
+          ">
+            DIFERENTES PASIONES, UNA MISMA COMUNIDAD
+          </span>
+
+          <span style="
+            color:#ff941f;
+            font-size:15px;
+          ">✦</span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+    <!-- =====================================
+         ARCHIVO HISTÓRICO
+    ====================================== -->
+
+    <section class="portal-archive section" id="archivo">
+
+      <div class="container">
+
+        <div class="portal-section-heading">
+
+          <p class="portal-kicker">NUESTRA HISTORIA</p>
+
+          <h2>
+            EL CAMINO <span>CONTINÚA.</span>
+          </h2>
+
+          <p>
+            Recordamos los encuentros que nos trajeron hasta aquí
+            y celebramos a quienes formaron parte.
+          </p>
+
+        </div>
+
+
+        <div class="portal-archive-grid">
+
+
+          <!-- PRIMERA EDICIÓN -->
+
+          
+<article class="portal-archive-card">
+  <div class="portal-archive-number">2026 / 01</div>
+
+  <p class="portal-kicker">PRIMERA EDICIÓN</p>
+
+  <h3>NEXUS FEST 2026</h3>
+
+  <p>
+    La primera gran reunión de nuestra comunidad en Frontera:
+    invitados especiales, concursos, expositores, cosplay,
+    arte y experiencias.
+  </p>
+
+  <a href="nexus-fest-2026.html" class="portal-archive-link">
+    REVIVIR LA PRIMERA EDICIÓN <span>→</span>
+  </a>
+</article>
+
+
+
+          <!-- HALLOWEEN -->
+
+          
+<article class="portal-archive-card">
+
+  <div class="portal-archive-number">2026 / 02</div>
+
+  <p class="portal-kicker">ENCUENTRO COMUNITARIO</p>
+
+  <h3>HALLOWEEN NEXUS</h3>
+
+  <p>
+    Una tarde de convivencia, cosplay, dulces y fotografías
+    espontáneas compartida con los cosplayers y las familias
+    de Frontera.
+  </p>
+
+  <a href="halloween-nexus-2026.html" class="portal-archive-link">
+    REVIVIR ESTE ENCUENTRO <span>→</span>
+  </a>
+
+</article>
+
+
+
+        </div>
+
+        <p class="portal-archive-note">
+          Los archivos fotográficos y las páginas históricas
+          se irán incorporando por etapas.
+        </p>
 
       </div>
 
     </section>
 
 
-    <!-- ========================= -->
-    <!-- CTA FINAL -->
-    <!-- ========================= -->
+    <!-- =====================================
+         CIERRE Y LLAMADO A LA COMUNIDAD
+    ====================================== -->
 
-    <section class="final-cta">
+    <section class="portal-final">
 
       <div class="container">
 
-        <img
-          src="assets/img/logo-nexus-fest-sin-fondo.png"
-          alt="NEXUS FEST"
-          class="final-logo"
-        >
+        <p class="portal-kicker">
+          NOS ENCONTRAMOS EN NEXUS
+        </p>
 
         <h2>
-          ¿ESTÁS LISTO?
+          LO QUE NOS UNE<br>
+          <span>ES LO QUE NOS MUEVE.</span>
         </h2>
 
         <p>
-          Sigue nuestras redes y descubre
-          todo lo que estamos preparando.
+          Mantente cerca. Lo que viene también puede formar parte de tu historia.
         </p>
 
-        <div class="cta-buttons">
-
-          <!--
-            El enlace oficial de Facebook se agregará
-            cuando coloquemos la URL exacta de la página.
-          -->
-
-          <a
-            href="https://www.facebook.com/share/1Kh1a2YHDY/"
-            class="btn btn-primary"
-          >
-            FACEBOOK
-          </a>
-
-          <a
-            href="#concursos"
-            class="btn btn-outline"
-          >
-            VER CONCURSOS
-          </a>
-
-        </div>
+        <a
+          class="btn btn-primary"
+          href="https://www.facebook.com/share/1Kh1a2YHDY/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          ACOMPÁÑANOS
+        </a>
 
       </div>
 
@@ -788,26 +1014,23 @@
   </main>
 
 
-  <!-- ========================= -->
-  <!-- FOOTER -->
-  <!-- ========================= -->
+  <!-- =====================================
+       PIE DE PÁGINA
+  ====================================== -->
 
-  <footer class="footer">
+  <footer class="footer portal-footer">
 
     <div class="container">
 
       <img
-        src="assets/img/logo-nexus-fest-sin-fondo.png"
-        alt="NEXUS FEST"
+        src="assets/img/logo-nexus.png"
+        alt="NEXUS"
         class="footer-logo"
       >
 
       <p>
-        NEXUS FEST · Primera Edición
-      </p>
-
-      <p>
-        04 de octubre de 2026 · Frontera, Centla, Tabasco
+        Un punto de encuentro para la cultura,
+        las pasiones y la comunidad.
       </p>
 
       <p class="footer-slogan">
@@ -815,17 +1038,13 @@
       </p>
 
       <small>
-        © 2026 NEXUS FEST. Todos los derechos reservados.
+        © 2027 NEXUS. Todos los derechos reservados.
       </small>
 
     </div>
 
   </footer>
 
-
-  <!-- ========================= -->
-  <!-- JAVASCRIPT -->
-  <!-- ========================= -->
 
   <script src="js/main.js"></script>
 

@@ -1,0 +1,728 @@
+
+/* =====================================================
+   HALLOWEEN NEXUS 2026
+   Estilos exclusivos de esta página
+===================================================== */
+
+.halloween-page {
+  background: #08080d;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+.halloween-page section[id] {
+  scroll-margin-top: 100px;
+}
+
+.hn-kicker {
+  color: #ff922b;
+  font-size: .68rem;
+  font-weight: 900;
+  letter-spacing: .19em;
+  line-height: 1.6;
+}
+
+
+/* =====================================================
+   PORTADA
+===================================================== */
+
+.hn-hero {
+  position: relative;
+  min-height: 650px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 50% 25%,
+      rgba(255, 111, 0, .22),
+      transparent 35%
+    ),
+    linear-gradient(
+      135deg,
+      #08080d,
+      #17101b 55%,
+      #08080d
+    );
+}
+
+.hn-hero-background {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, .55),
+      rgba(0, 0, 0, .78)
+    ),
+    url("../assets/img/eventos/halloween-nexus-2026/portada/halloween-nexus-portada.jpg");
+
+  background-position: center;
+  background-size: cover;
+
+  opacity: .62;
+  transform: scale(1.02);
+}
+
+.hn-hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      transparent 20%,
+      rgba(0, 0, 0, .55) 100%
+    );
+
+  pointer-events: none;
+}
+
+.hn-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    linear-gradient(
+      rgba(255, 255, 255, .025) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, .025) 1px,
+      transparent 1px
+    );
+
+  background-size: 55px 55px;
+
+  pointer-events: none;
+}
+
+.hn-hero-content {
+  position: relative;
+  z-index: 2;
+
+  width: min(90%, 950px);
+  margin: 0 auto;
+
+  padding: 4rem 0;
+
+  text-align: center;
+}
+
+.hn-back-link {
+  display: inline-block;
+  margin-bottom: 2rem;
+
+  color: #ccc;
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+
+  text-decoration: none;
+  transition: color .25s ease;
+}
+
+.hn-back-link:hover {
+  color: #ff922b;
+}
+
+.hn-eyebrow {
+  color: #ffb36b;
+  font-size: .7rem;
+  font-weight: 900;
+  letter-spacing: .2em;
+}
+
+.hn-edition {
+  margin: .8rem 0 1rem;
+
+  color: #ff922b;
+  font-size: .75rem;
+  font-weight: 900;
+  letter-spacing: .3em;
+}
+
+.hn-hero h1 {
+  color: #fff;
+
+  font-family: "Orbitron", sans-serif;
+  font-size: clamp(2.8rem, 8vw, 6rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -.045em;
+
+  text-shadow: 0 5px 35px rgba(0, 0, 0, .65);
+}
+
+.hn-hero h1 span {
+  display: block;
+  color: #ff851c;
+}
+
+.hn-hero-copy {
+  max-width: 680px;
+  margin: 1.4rem auto 1.8rem;
+
+  color: #ddd;
+  font-size: clamp(.9rem, 1.8vw, 1.05rem);
+  line-height: 1.8;
+}
+
+.hn-event-data {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .8rem;
+
+  color: #eee;
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+
+.hn-event-data i {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #ff922b;
+}
+
+.hn-scroll-link {
+  display: inline-block;
+  margin-top: 2.7rem;
+
+  color: #ccc;
+  font-size: .65rem;
+  font-weight: 900;
+  letter-spacing: .14em;
+
+  text-decoration: none;
+  transition: color .25s ease;
+}
+
+.hn-scroll-link:hover {
+  color: #ff922b;
+}
+
+.hn-scroll-link span {
+  margin-left: .5rem;
+  color: #ff922b;
+  font-size: 1rem;
+}
+
+
+/* =====================================================
+   HISTORIA DEL ENCUENTRO
+===================================================== */
+
+.hn-story {
+  background: #f7f7f9;
+  color: #111;
+}
+
+.hn-story-grid {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.hn-story-heading h2 {
+  margin-top: .8rem;
+
+  color: #111;
+
+  font-family: "Orbitron", sans-serif;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.hn-story-heading h2 span {
+  display: block;
+  color: #e66b00;
+}
+
+.hn-story-copy p {
+  margin-bottom: 1rem;
+
+  color: #555;
+  font-size: .94rem;
+  line-height: 1.9;
+}
+
+.hn-story-copy .hn-story-highlight {
+  margin-top: 1.5rem;
+  padding-left: 1rem;
+
+  border-left: 3px solid #f07812;
+
+  color: #222;
+  font-weight: 800;
+}
+
+
+/* =====================================================
+   ENCABEZADOS DE SECCIÓN
+===================================================== */
+
+.hn-cosplayers,
+.hn-videos {
+  background: #08080d;
+  color: #fff;
+}
+
+.hn-moments {
+  background: #f7f7f9;
+  color: #111;
+}
+
+.hn-heading {
+  max-width: 760px;
+  margin: 0 auto 2.7rem;
+  text-align: center;
+}
+
+.hn-heading h2 {
+  margin-top: .7rem;
+
+  color: #fff;
+
+  font-family: "Orbitron", sans-serif;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.hn-heading h2 span {
+  color: #ff851c;
+}
+
+.hn-heading > p:last-child {
+  margin-top: .9rem;
+
+  color: #aaa;
+  font-size: .9rem;
+  line-height: 1.8;
+}
+
+.hn-moments .hn-heading h2 {
+  color: #111;
+}
+
+.hn-moments .hn-heading > p:last-child {
+  color: #666;
+}
+
+
+/* =====================================================
+   GALERÍA
+===================================================== */
+
+.hn-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.hn-photo {
+  position: relative;
+
+  display: block;
+  width: 100%;
+  min-width: 0;
+
+  padding: 0;
+  overflow: hidden;
+
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 10px;
+
+  background: #171720;
+
+  cursor: zoom-in;
+  text-align: left;
+}
+
+.hn-moments .hn-photo {
+  border-color: #e2e2e7;
+}
+
+.hn-photo img {
+  display: block;
+
+  width: 100%;
+  height: 260px;
+
+  object-fit: cover;
+
+  transition:
+    transform .4s ease,
+    opacity .4s ease;
+}
+
+.hn-photo:hover img {
+  transform: scale(1.05);
+  opacity: .82;
+}
+
+.hn-photo-label {
+  position: absolute;
+  left: .7rem;
+  right: .7rem;
+  bottom: .7rem;
+
+  padding: .55rem .7rem;
+
+  border-radius: 4px;
+
+  color: #fff;
+  background: rgba(0, 0, 0, .72);
+
+  font-size: .57rem;
+  font-weight: 900;
+  letter-spacing: .09em;
+}
+
+.hn-photo-large {
+  grid-column: span 2;
+}
+
+.hn-photo-large img {
+  height: 300px;
+}
+
+.hn-gallery-note {
+  margin-top: 1.5rem;
+
+  color: #777;
+  font-size: .75rem;
+  line-height: 1.7;
+  text-align: center;
+}
+
+
+/* =====================================================
+   VIDEOS
+===================================================== */
+
+.hn-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.hn-video-card {
+  min-width: 0;
+  overflow: hidden;
+
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 10px;
+
+  background: #111119;
+}
+
+.hn-video-card video {
+  display: block;
+
+  width: 100%;
+  max-height: 420px;
+
+  background: #000;
+  object-fit: contain;
+}
+
+.hn-video-info {
+  padding: 1rem 1.1rem 1.2rem;
+}
+
+.hn-video-info > span {
+  color: #ff922b;
+  font-size: .58rem;
+  font-weight: 900;
+  letter-spacing: .14em;
+}
+
+.hn-video-info h3 {
+  margin: .5rem 0;
+
+  color: #fff;
+
+  font-family: "Orbitron", sans-serif;
+  font-size: .95rem;
+  line-height: 1.5;
+}
+
+.hn-video-info p {
+  color: #aaa;
+  font-size: .78rem;
+  line-height: 1.7;
+}
+
+.hn-video-note {
+  margin-top: 1.3rem;
+
+  color: #999;
+  font-size: .72rem;
+  line-height: 1.7;
+  text-align: center;
+}
+
+
+/* =====================================================
+   MENSAJE FINAL
+===================================================== */
+
+.hn-thanks {
+  padding: 5.5rem 0;
+
+  color: #fff;
+  text-align: center;
+
+  background:
+    radial-gradient(
+      circle at 50% 0,
+      rgba(255, 122, 0, .17),
+      transparent 45%
+    ),
+    #050509;
+}
+
+.hn-thanks h2 {
+  margin: .8rem 0 1.2rem;
+
+  color: #fff;
+
+  font-family: "Orbitron", sans-serif;
+  font-size: clamp(1.9rem, 5vw, 3.6rem);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.hn-thanks h2 span {
+  display: block;
+  color: #ff851c;
+}
+
+.hn-thanks > .container > p:not(.hn-kicker) {
+  max-width: 680px;
+  margin: 0 auto 1rem;
+
+  color: #aaa;
+  font-size: .9rem;
+  line-height: 1.8;
+}
+
+.hn-return-link {
+  display: inline-block;
+  margin-top: 1.5rem;
+
+  color: #ff922b;
+  font-size: .7rem;
+  font-weight: 900;
+  letter-spacing: .1em;
+
+  text-decoration: none;
+  transition: color .25s ease;
+}
+
+.hn-return-link:hover {
+  color: #fff;
+}
+
+
+/* =====================================================
+   VISOR DE FOTOGRAFÍAS
+===================================================== */
+
+.hn-lightbox {
+  position: fixed;
+  inset: 0;
+
+  width: min(94vw, 1200px);
+  max-width: none;
+  max-height: 92vh;
+
+  margin: auto;
+  padding: 3rem 1rem 1rem;
+
+  border: 1px solid rgba(255, 255, 255, .18);
+  border-radius: 10px;
+
+  background: #08080d;
+  color: #fff;
+}
+
+.hn-lightbox::backdrop {
+  background: rgba(0, 0, 0, .91);
+}
+
+.hn-lightbox img {
+  display: block;
+
+  max-width: 100%;
+  max-height: calc(92vh - 4rem);
+
+  width: auto;
+  height: auto;
+
+  margin: 0 auto;
+
+  object-fit: contain;
+}
+
+.hn-lightbox-close {
+  position: absolute;
+  top: .35rem;
+  right: .8rem;
+
+  width: 40px;
+  height: 40px;
+
+  border: 0;
+  border-radius: 50%;
+
+  color: #fff;
+  background: #24242d;
+
+  font-size: 1.8rem;
+  line-height: 1;
+
+  cursor: pointer;
+}
+
+.hn-lightbox-close:hover {
+  background: #e66b00;
+}
+
+
+/* =====================================================
+   ARCHIVOS PENDIENTES
+===================================================== */
+
+.hn-photo.hn-image-missing {
+  min-height: 180px;
+  cursor: default;
+
+  background:
+    linear-gradient(
+      135deg,
+      #171720,
+      #29232d
+    );
+}
+
+.hn-photo.hn-image-missing img {
+  display: none;
+}
+
+.hn-photo.hn-image-missing::after {
+  content: "FOTOGRAFÍA PENDIENTE";
+
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 1rem;
+
+  color: #aaa;
+  font-size: .65rem;
+  font-weight: 900;
+  letter-spacing: .1em;
+  text-align: center;
+}
+
+
+/* =====================================================
+   RESPONSIVE · TABLET
+===================================================== */
+
+@media (max-width: 900px) {
+
+  .hn-story-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+}
+
+
+/* =====================================================
+   RESPONSIVE · MÓVIL
+===================================================== */
+
+@media (max-width: 768px) {
+
+  .hn-hero {
+    min-height: auto;
+  }
+
+  .hn-hero-content {
+    padding: 3.5rem 0;
+  }
+
+  .hn-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hn-photo-large {
+    grid-column: span 2;
+  }
+
+  .hn-photo-large img {
+    height: 240px;
+  }
+
+}
+
+
+/* =====================================================
+   RESPONSIVE · TELÉFONOS PEQUEÑOS
+===================================================== */
+
+@media (max-width: 540px) {
+
+  .hn-event-data {
+    flex-direction: column;
+    gap: .45rem;
+  }
+
+  .hn-event-data i {
+    display: none;
+  }
+
+  .hn-hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hn-gallery-grid,
+  .hn-video-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hn-photo-large {
+    grid-column: span 1;
+  }
+
+  .hn-photo img,
+  .hn-photo-large img {
+    height: 240px;
+  }
+
+  .hn-lightbox {
+    width: 96vw;
+    padding: 3rem .5rem .5rem;
+  }
+
+}
